@@ -49,10 +49,32 @@ const bio = [
 
 const workExperiences: WorkExperience[] = [
   {
+    company: 'Nigerent',
+    role: 'Founding Frontend Engineer',
+    startDate: 'MAY 2026',
+    endDate: 'PRESENT',
+    achievements: [
+      'Built the frontend of Nigerent from the ground up with Next.js: a Nigerian real estate marketplace for shortlets, long-term rentals and properties for sale.',
+      'Developed the property search experience, with filters for location, check-in/check-out dates, guests, beds, baths and price range across shortlet, rent and sale listings.',
+      'Built listing and property detail pages, including VR tour support, plus the Signature Lifestyle section and the sign-up and sign-in flows.',
+      'Set the frontend architecture, component patterns and SEO foundations for a product launching in Lagos and expanding to more Nigerian cities.',
+    ],
+  },
+  {
+    company: 'Conviso',
+    role: 'Frontend Engineer',
+    startDate: 'JAN 2025',
+    endDate: 'PRESENT',
+    achievements: [
+      'Building the frontend of Conviso, a behavioural messaging platform that helps growing teams run automated customer journeys across email, WhatsApp and push from one place.',
+      'Developing journey, campaign and analytics interfaces with Next.js, React Query, TypeScript and Tailwind CSS, integrated with backend APIs.',
+    ],
+  },
+  {
     company: 'Codematic Technology Services',
     role: 'Software Engineer I',
     startDate: 'SEPT 2023',
-    endDate: 'PRESENT',
+    endDate: 'MAY 2026',
     achievements: [
       'Built and optimized user-facing applications that support mission-critical technologies, enabling seamless interactions for end users.',
       'Collaborated across teams to deliver features that improved analytics and metrics dashboards, enabling stakeholders to measure the impact of product initiatives on key success metrics.',
