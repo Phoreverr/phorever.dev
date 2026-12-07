@@ -21,6 +21,18 @@ type Project = {
 const projects: Project[] = [
   {
     id: uuid(),
+    title: 'Nigerent',
+    category: 'Real Estate Marketplace',
+    shortDescription:
+      'A Nigerian real estate marketplace to find shortlets, long-term rentals and properties for sale, with rich search filters and VR tours. Built as founding frontend engineer.',
+    github: '',
+    live: 'https://nigerent.com/',
+    stack: 'Nextjs + TypeScript + TailwindCSS + API Integration',
+    isPrivate: true,
+    isLive: true,
+  },
+  {
+    id: uuid(),
     title: 'Conviso',
     category: 'B2B Platform',
     shortDescription:
