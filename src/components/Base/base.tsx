@@ -17,7 +17,7 @@ export default function Base() {
         <div className="description">
           <p className="description_lead">
             <span>
-              I'm a <span className="highlight">Senior Frontend Engineer</span> who turns complex products into fast,
+              I'm a <span className="highlight">Frontend Engineer</span> who turns complex products into fast,
               dependable interfaces.
             </span>
           </p>
